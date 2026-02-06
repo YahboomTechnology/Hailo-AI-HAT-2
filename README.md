@@ -1,0 +1,1 @@
+# Hailo-AI-HAT-2
